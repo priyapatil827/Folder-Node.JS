@@ -9,6 +9,7 @@ export const addMovie = async (req, res) => {
       releaseYear,
       genre,
       poster: "uploads/" + req.file.filename,
+      description: req.body.description,
     });
     res.json({ message: "Movie added successfully", movie });
   } catch (err) {

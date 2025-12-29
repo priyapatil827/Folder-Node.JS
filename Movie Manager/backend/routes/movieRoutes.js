@@ -24,7 +24,7 @@ const upload = multer({ storage });
 
 router.post("/api", upload.single("poster"), addMovie);
 router.get("/api", getMovie);
-router.put("/api", updateMovie);
-router.delete("/api", deleteMovie);
+router.put("/api/:id", upload.single("poster"), updateMovie);
+router.delete("/api/:id", deleteMovie);
 
 export default router;

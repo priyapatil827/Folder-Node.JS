@@ -1,0 +1,170 @@
+.home-container {
+  padding: 25px;
+  background: #FAF3E1;
+  min-height: 100vh;
+  font-family: 'Helvetica Neue', sans-serif;
+}
+
+.home-container h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #222222;
+}
+
+.search-box {
+  padding: 10px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  border: 1px solid gray;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.movie-card {
+  padding: 12px;
+  background: #F5E7C6;
+  border-radius: 15px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.movie-card h3 {
+  margin: 5px 0;
+  font-size: 18px;
+  color: #222222;
+}
+
+.movie-card p {
+  margin: 3px 0;
+  color: #333;
+}
+
+.movie-card .buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.movie-card .buttons button {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.movie-card .buttons button:hover {
+  transform: scale(1.05);
+}
+
+.view-btn { background: #222222; color: white; }
+.edit-btn { background: #FF6D1F; color: white; }
+.delete-btn { background: crimson; color: white; }
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 15px;
+}
+
+.modal {
+  background: white;
+  padding: 25px 20px 20px 20px;
+  border-radius: 20px;
+  width: 380px;
+  max-width: 95%;
+  position: relative;
+  animation: fadeIn 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+.modal button.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.modal button.close-btn:hover { transform: scale(1.2); }
+
+.modal img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.modal-content h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #222222;
+}
+
+.modal-content p {
+  font-size: 16px;
+  margin: 5px 0;
+  color: #333;
+  line-height: 1.4;
+}
+
+.modal-content p b { color: #222; }
+
+/* Edit modal inputs */
+.modal input[type="text"], .modal input[type="file"] {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid gray;
+}
+
+.modal .save-btn {
+  margin-top: 10px;
+  width: 100%;
+  background: #FF6D1F;
+  color: white;
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}

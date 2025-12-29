@@ -7,6 +7,7 @@ const movieSchema = new mongoose.Schema(
     releaseYear: { type: Number, required: true },
     genre: { type: String, required: true },
     poster: { type: String, required: true },
+    description: { type: String },
   },
   { timestamps: true }
 );
